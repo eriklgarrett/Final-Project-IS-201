@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Travels and Photography</title>
+    <link rel="stylesheet" href="css/fromscratch.css">
+</head>
+<body>
+    <div class="page-shell">
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="webapp.html">Travel Game</a>
+            <a href="#tableau">Tableau</a>
+            <a href="#my-photos">My Photos</a>
+            <a href="#learn-photography">Want to Learn More About Photography</a>
+        </nav>
+        <main>
+            <div class="intro-card">
+                <h1>My Travels and Photography</h1>
+                <p>I love nature photography and capturing beautiful moments in time. Being outdoors helps me slow down and notice the small details in the world around me. I enjoy looking back at my photos and remembering how each place felt.</p>
+            </div>
+
+            <section class="future-travel">
+                <h2>Next Three Trip Locations</h2>
+                <ol>
+                    <li>
+                        Iceland
+                        <ul>
+                            <li>Explore volcanoes</li>
+                            <li>See geometric basalt columns</li>
+                            <li>Relax in hot springs</li>
+                            <li>Visit black-sand beaches</li>
+                            <li>See the aurora borealis</li>
+                        </ul>
+                    </li>
+                    <li>
+                        The Italian Dolomites
+                        <ul>
+                            <li>Cortina d'Ampezzo, a 2026 Winter Olympics host location</li>
+                            <li>Tre Cime di Lavaredo</li>
+                            <li>Lago di Braies</li>
+                        </ul>
+                    </li>
+                    <li>
+                        Australia
+                        <ul>
+                            <li>Great Barrier Reef</li>
+                            <li>Daintree Rainforest</li>
+                            <li>Uluru</li>
+                        </ul>
+                    </li>
+                </ol>
+            </section>
+
+            <section class="photo-section" id="my-photos">
+                <h2>Places I've Photographed</h2>
+                <div class="photo-grid">
+                    <figure>
+                        <img src="assets/img/Olympic%20National%20Park.JPG" alt="A photo taken at Olympic National Park">
+                        <figcaption>Olympic National Park</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="assets/img/Stewart%20Falls.jpg" alt="A photo taken at Stewart Falls">
+                        <figcaption>Stewart Falls</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="assets/img/Kitsap%20Memorial%20Park.JPG" alt="A photo taken at Kitsap Memorial Park">
+                        <figcaption>Kitsap Memorial Park</figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <section class="video-section" id="learn-photography">
+                <h2>Getting Started with Photography</h2>
+                <p>Interested in trying photography? This video can help you take a first step.</p>
+                <div class="video-container">
+                    <iframe
+                        src="https://www.youtube-nocookie.com/embed/L7GfndMQUzk"
+                        title="A video to help viewers get started with photography"
+                        loading="lazy"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </section>
+
+            <section class="tableau-section" id="tableau">
+                <h2>International Tourism</h2>
+                <p>Explore this interactive Tableau visualization of international tourism.</p>
+                <div class="tableau-container">
+                    <div class="tableauPlaceholder" id="viz1797281031590" style="position: relative">
+                        <noscript>
+                            <a href="https://public.tableau.com/views/shared/3PFSP3QG5">
+                                <img alt="International tourism visualization" src="https://public.tableau.com/static/images/3P/3PFSP3QG5/1_rss.png">
+                            </a>
+                        </noscript>
+                        <object class="tableauViz" style="display: none;">
+                            <param name="host_url" value="https://public.tableau.com/">
+                            <param name="embed_code_version" value="3">
+                            <param name="path" value="shared/3PFSP3QG5">
+                            <param name="toolbar" value="yes">
+                            <param name="static_image" value="https://public.tableau.com/static/images/3P/3PFSP3QG5/1.png">
+                            <param name="animate_transition" value="yes">
+                            <param name="display_static_image" value="yes">
+                            <param name="display_spinner" value="yes">
+                            <param name="display_overlay" value="yes">
+                            <param name="display_count" value="yes">
+                            <param name="language" value="en-US">
+                        </object>
+                    </div>
+                </div>
+                <script>
+                    (() => {
+                        const container = document.getElementById("viz1797281031590");
+                        const vizElement = container.querySelector("object.tableauViz");
+                        vizElement.style.width = "100%";
+                        vizElement.style.height = "927px";
+                        const scriptElement = document.createElement("script");
+                        scriptElement.src = "https://public.tableau.com/javascripts/api/viz_v1.js";
+                        vizElement.parentNode.insertBefore(scriptElement, vizElement);
+                    })();
+                </script>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
